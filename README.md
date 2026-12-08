@@ -1,6 +1,8 @@
 # Data Ethics and Visualization Audit
 
-Can a chart exaggerate a small disparity? Can a model learn a large one from historical labels? This portfolio extension of the group presentation *The Ethics of Data Visualization* uses a reproducible synthetic experiment to demonstrate both.
+**Project by Khalid**
+
+Can a chart exaggerate a small disparity? Can a model learn a large one from historical labels? This project uses a reproducible synthetic experiment to demonstrate both. Its visualization examples were inspired by the course presentation *The Ethics of Data Visualization*.
 
 ![The same approval rates, 52.43% and 51.34%, shown with zero and truncated baselines](results/axis_comparison.png)
 
